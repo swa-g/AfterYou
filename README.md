@@ -4,7 +4,7 @@
 
 What happens when every car on the road is learning and no light, sign or priority rule says who goes first? This repository has the simulator scenes, ten training methods and 355 trained models from our ICAART 2027 paper.
 
-[Project page](https://swa-g.github.io/AfterYou/) · [Trained models](https://github.com/swa-g/AfterYou/releases/tag/v1.0.0) · [How to cite](#citation)
+[Project page](https://swarnendughosh.com/AfterYou/) · [Trained models](https://github.com/swa-g/AfterYou/releases/tag/v1.0.0) · [How to cite](#citation)
 
 ![Car trajectories at six junction types for the starting policy and three trained methods](docs/assets/fig_paint_grid.png)
 

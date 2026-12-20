@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://swa-g.github.io/AfterYou/"
+Homepage = "https://swarnendughosh.com/AfterYou/"
 Repository = "https://github.com/swa-g/AfterYou"
 
 [project.scripts]

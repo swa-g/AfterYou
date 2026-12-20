@@ -4,7 +4,7 @@ title: "After You: learning cars at junctions without priority rules"
 type: software
 license: MIT
 repository-code: "https://github.com/swa-g/AfterYou"
-url: "https://swa-g.github.io/AfterYou/"
+url: "https://swarnendughosh.com/AfterYou/"
 authors: &authors
   - {family-names: Ghosh, given-names: Swarnendu}
   - {family-names: Sadhukhan, given-names: Deepan}
