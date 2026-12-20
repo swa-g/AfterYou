@@ -1,0 +1,286 @@
+{
+ "direct-ppo_straight-road": {
+  "sha256": "de0fd998ae6b5e48f95120b811b4ce6caf17bcc7cb5156c2bf8bd092d65fda22",
+  "bytes": 49616101
+ },
+ "direct-ppo_on-ramp": {
+  "sha256": "fdccf13cacaa40ca5fe299d136f456c06cc78302fe24e76f53252f3e63ffdd57",
+  "bytes": 49615686
+ },
+ "direct-ppo_diamond": {
+  "sha256": "77af3b8924d182935a979a51a0d36237424e6e6026337e6ed2e5cac84b45b1ba",
+  "bytes": 49615374
+ },
+ "direct-ppo_t-junction": {
+  "sha256": "ea5e0592bf7f7c79a23367815f2c3b892145d93772ed4112fbedf34875a76fbb",
+  "bytes": 49614754
+ },
+ "direct-ppo_crossing": {
+  "sha256": "f71bdd14f196ee6457001106abe34d08766bf3ed35e20fd770121ed79bdefb75",
+  "bytes": 49614657
+ },
+ "direct-ppo_roundabout": {
+  "sha256": "7c946f7d47d45a4b0a23ce9e4d6cb66de6ee1328fbd8a4062581a4ad3dc1ba51",
+  "bytes": 49615345
+ },
+ "direct-ppo_street-grid": {
+  "sha256": "7ed720eca80d98917d473a1a152c02ddf8dff2bbfe6482c9635e9b58bf5e5bd1",
+  "bytes": 49611836
+ },
+ "penalty-1_straight-road": {
+  "sha256": "6c8b1517e1a9dab954682d30fe464742dbefa08d1ea38e9321d4c89d21f62716",
+  "bytes": 49615020
+ },
+ "penalty-1_on-ramp": {
+  "sha256": "bd61d51addfb72f9122e5ff6a24cf5aa6641b261d5ab47f27fd36649c640dede",
+  "bytes": 49614404
+ },
+ "penalty-1_diamond": {
+  "sha256": "956da74746260173956c011fe6b0bfc95b5c96429899bd922520e704bc1ca61c",
+  "bytes": 49614685
+ },
+ "penalty-1_t-junction": {
+  "sha256": "73ceb801e9f154f0f87bb588c9381499d5c1a19cc7339ad8ec7092f122455ccc",
+  "bytes": 49613656
+ },
+ "penalty-1_crossing": {
+  "sha256": "503336e88e8a19cbf3ca42aee601732c5ba3b92ca2342fe6f19f52b128cc208e",
+  "bytes": 49613928
+ },
+ "penalty-1_roundabout": {
+  "sha256": "bd6e0095696eaf26e3684a37133b567ac6efba45ab729fa4d4dcb9036fad1ca1",
+  "bytes": 49615237
+ },
+ "penalty-1_street-grid": {
+  "sha256": "a4e009edb2ed224d86400eaaad0446f370f276aa88929ce69925f1dbda7231d9",
+  "bytes": 49613215
+ },
+ "penalty-4_straight-road": {
+  "sha256": "c614bca3f73c2f47d02dadd6840e42bb8a36ffc3a403563dac63ad9ebc6a7f73",
+  "bytes": 49613793
+ },
+ "penalty-4_on-ramp": {
+  "sha256": "eaa4c98e30b0fb27665f070decb3184fbf52bad2fdf61061344be25756134e30",
+  "bytes": 49614947
+ },
+ "penalty-4_diamond": {
+  "sha256": "d7d7d5d95335e4bf5f539537f39f1319fd742e45954ae063b9d584d52ee60637",
+  "bytes": 49615032
+ },
+ "penalty-4_t-junction": {
+  "sha256": "7b91095d87e7f846f5e0ae785562bc2d7822824a74525ab4614d8c8a4d632c92",
+  "bytes": 49614562
+ },
+ "penalty-4_crossing": {
+  "sha256": "e05681bd0229e33e908b0a31664d6f73952c904f37fdd83185ba13117d3e4a31",
+  "bytes": 49614504
+ },
+ "penalty-4_roundabout": {
+  "sha256": "4fa74a2ebad17000509292908e42b6468f82313469778c468013777aa38697f6",
+  "bytes": 49615682
+ },
+ "penalty-4_street-grid": {
+  "sha256": "b1834db56b94c7f80226c68821561eccff6c41a3107dde9be79e6e90dc34a4a7",
+  "bytes": 49613277
+ },
+ "ppo-lag-1-2_straight-road": {
+  "sha256": "c67db721320e8f3add7ac4cea659720a1f9698da62dfde52b1c2e7e1afc93cdc",
+  "bytes": 49614020
+ },
+ "ppo-lag-1-2_on-ramp": {
+  "sha256": "c5022e3276e8319dfa98ea7814073e9228ceba20050899ed93ed62d18da7cf4f",
+  "bytes": 49615926
+ },
+ "ppo-lag-1-2_diamond": {
+  "sha256": "a0d3e07094e20765ee6b9263dbdb70ee71aa898e304c5b60ceb13ae6a21e07e6",
+  "bytes": 49615104
+ },
+ "ppo-lag-1-2_t-junction": {
+  "sha256": "6796847659672583a17552c537ff1db65e36de39aa23af7d4dac58ec82c13250",
+  "bytes": 49614425
+ },
+ "ppo-lag-1-2_crossing": {
+  "sha256": "c856262fafe842d7224176a6d4906bffc33da639a289aa99ce6165c3fa9b2415",
+  "bytes": 49613414
+ },
+ "ppo-lag-1-2_roundabout": {
+  "sha256": "99144cd5b4d71e4caa56a5001ff9384d879ea5628147f7ba6c443a8ea9162c08",
+  "bytes": 49614133
+ },
+ "ppo-lag-1-2_street-grid": {
+  "sha256": "82f89f73bb49527eb53179219297ac72b81fd6b9332ee02550106ec030ef9fd6",
+  "bytes": 49612549
+ },
+ "ppo-lag-1-4_straight-road": {
+  "sha256": "bf5b11518105ef91aec9dd9d497de6df1c43a2ec80799cb42d1762544d3bf063",
+  "bytes": 49612589
+ },
+ "ppo-lag-1-4_on-ramp": {
+  "sha256": "da7a523ef84d149ae114fe189f30b3de80f11551625ae01e70d33aa17801522c",
+  "bytes": 49615284
+ },
+ "ppo-lag-1-4_diamond": {
+  "sha256": "5d6cc685d271ba8087fd250ab646d3bdba8888f63dad59e5571ae8f3401064a5",
+  "bytes": 49615253
+ },
+ "ppo-lag-1-4_t-junction": {
+  "sha256": "54faa9f5fa8bbd6720c95a1c51faa8fc3337559f646cd9864a3353a75d645d35",
+  "bytes": 49613527
+ },
+ "ppo-lag-1-4_crossing": {
+  "sha256": "b4214830eea6a933d7e6073becb38ab8b23481b61ff838d9c50cf1108fcc8517",
+  "bytes": 49614090
+ },
+ "ppo-lag-1-4_roundabout": {
+  "sha256": "3f08ed2f70366b9683d497f51ba4ac54b5cdbcd05ff315e3a274bff025c9930c",
+  "bytes": 49614586
+ },
+ "ppo-lag-1-4_street-grid": {
+  "sha256": "1ab58e50742c12a25998f24cac15765af0835d652ed61275dfa9f5adcf7bedde",
+  "bytes": 49613140
+ },
+ "ppo-lag-1-10_straight-road": {
+  "sha256": "f4c3e5ffa1aea1441ab0b49d9be2bcd4296f01b2b28dd2e66a42b1d2acea4f76",
+  "bytes": 49612946
+ },
+ "ppo-lag-1-10_on-ramp": {
+  "sha256": "e9fd07487d1a2a469cd2c5039a9142ab4ef12bed1b37fd15e75cd90aaedc2a93",
+  "bytes": 49615263
+ },
+ "ppo-lag-1-10_diamond": {
+  "sha256": "f05ed9c71c77134b95255f98cb9e2107908f3333c7342ed3a40535af7ea4d7b5",
+  "bytes": 49614643
+ },
+ "ppo-lag-1-10_t-junction": {
+  "sha256": "c435c8694e8afb507210ea4fe6d06e4a48cc1c884a6804315e7d616200efe177",
+  "bytes": 49614231
+ },
+ "ppo-lag-1-10_crossing": {
+  "sha256": "cb27e450a4739e41d512ade670db733fd00d87d52d9724efc8e69dcf612ddf24",
+  "bytes": 49613721
+ },
+ "ppo-lag-1-10_roundabout": {
+  "sha256": "8082d53491ee82509e9693761e1f9ccdb3cb80465b19408ee0425d0f99fe4baf",
+  "bytes": 49613508
+ },
+ "ppo-lag-1-10_street-grid": {
+  "sha256": "1bf3b91855be03249f6bba10a21cb362e91e36ec5b8c7e44680a950646491dce",
+  "bytes": 49613237
+ },
+ "shared-ppo_straight-road": {
+  "sha256": "6725875c93dd3e31b2543b06da5791ab366afcf6aa1ab594357e9db53a0b5a36",
+  "bytes": 6218051
+ },
+ "shared-ppo_on-ramp": {
+  "sha256": "5099d6ce712b2dfb154687ab67e3d72d1534b8bd2fe01eb3648ddd4a1b3a7f09",
+  "bytes": 6217577
+ },
+ "shared-ppo_diamond": {
+  "sha256": "04ae0aed0b2cfd1b7836f1dda6ed9fee3fd9cacd31b9ef0d3cd3c74880a0b777",
+  "bytes": 6217209
+ },
+ "shared-ppo_t-junction": {
+  "sha256": "1ef496719750fed7cd6d8bdf6def394856750dde71822db4b47ffcbaec826aeb",
+  "bytes": 6216910
+ },
+ "shared-ppo_crossing": {
+  "sha256": "14c0f76dab95ef1cedb122fdf8f64e59310ab66a077d9ab0c05a1b566685542a",
+  "bytes": 6217116
+ },
+ "shared-ppo_roundabout": {
+  "sha256": "52aa231fa8071fdddb8a5d329871cab283be2847c31d87ba2171a25aeaad8dda",
+  "bytes": 6217562
+ },
+ "shared-ppo_street-grid": {
+  "sha256": "9e10b683005ca142dd4cf968e8538abd45959a43dee86da3b72e736e9f020331",
+  "bytes": 6217261
+ },
+ "mappo_straight-road": {
+  "sha256": "db19eaf09df2f4a3175a6704f818b39c1a7af696d7e2e40c5bdc7919948238ca",
+  "bytes": 7885957
+ },
+ "mappo_on-ramp": {
+  "sha256": "bff24cbf1ad7fec2f25821fc5974b15a7dde8e2bc596ccd5fb9ecd547462e84f",
+  "bytes": 7886476
+ },
+ "mappo_diamond": {
+  "sha256": "6d98132aa7b587c9bb6d22342b791fb9277ad875ca098d8ecc8c1f243ebbde34",
+  "bytes": 7886369
+ },
+ "mappo_t-junction": {
+  "sha256": "890748fd6d7dea10e2e99184de9717b412bc77006a4d7e7f6d40f0419974f958",
+  "bytes": 7887053
+ },
+ "mappo_crossing": {
+  "sha256": "404d4bc47cac3158c75d522c9f7c67220f769de852a7a19dc83d84f1edc78457",
+  "bytes": 7886576
+ },
+ "mappo_roundabout": {
+  "sha256": "aa5bcd78a9400daa7b5dd7da75bb1e597c9145160ffc705b08a51468e981cccd",
+  "bytes": 7887581
+ },
+ "mappo_street-grid": {
+  "sha256": "91dc1825c928d7ebeacd9aff1288259a53b3d74c7f9a5803b1d66dc522a25b68",
+  "bytes": 7886821
+ },
+ "mappo-l_straight-road": {
+  "sha256": "49e09a9c61a454815ad6cda0d7bb34a6a08cc11e24839efd0cb9973361718db6",
+  "bytes": 7885523
+ },
+ "mappo-l_on-ramp": {
+  "sha256": "c38d027fdfea1fe411828fec0124225542b7c394c5c2a361d9e64dac259d02dd",
+  "bytes": 7886057
+ },
+ "mappo-l_diamond": {
+  "sha256": "54742ad6324ac62accf85e21c72e51b4a3ebc664d5bdb772896a820715e3e375",
+  "bytes": 7886608
+ },
+ "mappo-l_t-junction": {
+  "sha256": "550734984e67909980c1d3b1bdb639e30f7ca37735ceacacfbf65864dc477084",
+  "bytes": 7887959
+ },
+ "mappo-l_crossing": {
+  "sha256": "c585bac238d01923e863bc3a596cbe2998db7d9b28893a87adfee42c0f052bf0",
+  "bytes": 7887308
+ },
+ "mappo-l_roundabout": {
+  "sha256": "ff6ebe5d5c4e4edb80c54c5a96a399011439b3fe6856f6d4ab25a68869907e21",
+  "bytes": 7888063
+ },
+ "mappo-l_street-grid": {
+  "sha256": "348f9b07aa8dfaf2202ee1ec1394ce2eee832a38fcd4a44d6bb856818a1b84cb",
+  "bytes": 7886990
+ },
+ "copo-style_straight-road": {
+  "sha256": "afc68f4814ba56e16a574fe53d3e9b01918151f1f281f910f2632ef82ecb5b49",
+  "bytes": 6217855
+ },
+ "copo-style_on-ramp": {
+  "sha256": "fd961eccf51ae32808ab1b5278da355e427d7282f49efbaec89a61e907d9d4c5",
+  "bytes": 6218228
+ },
+ "copo-style_diamond": {
+  "sha256": "d9699448b1c641a69f07d41ab5e2acab2874fb0167e93c39f70e3402e7a32446",
+  "bytes": 6217559
+ },
+ "copo-style_t-junction": {
+  "sha256": "2136037c30596b165e728a87a7360ce97769e8f2c0d872cdb49ce0310f3de3b3",
+  "bytes": 6218352
+ },
+ "copo-style_crossing": {
+  "sha256": "58e57c1278aa18b5cad6c1f40dc11071fa0fe9d90ba02ab56d44cea9c800c9dc",
+  "bytes": 6218089
+ },
+ "copo-style_roundabout": {
+  "sha256": "cfbe1367313953d8c2e46eb1f345e6873ae16f87dfef569b8b0a8a4cecd52ee7",
+  "bytes": 6218548
+ },
+ "copo-style_street-grid": {
+  "sha256": "1e98dd3ffc51e59fea38dbbb79aec2e5870b66cc1fc0361ac05badd0d09adc45",
+  "bytes": 6218053
+ },
+ "graduate": {
+  "sha256": "83b7c8072f66e2339ccc17fcab4efb360be7afaae5f7712ed406cd255fd2ca15",
+  "bytes": 6217579
+ }
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After You: How Do Driving Agents Negotiate in a City Without Traffic Rules?</title>
+<meta name="description" content="Multi-agent reinforcement learning for autonomous driving at unsignalised intersections: seven MetaDrive scenes, ten methods and 355 trained models. ICAART 2027.">
+<link rel="canonical" href="https://swa-g.github.io/AfterYou/">
+<meta name="citation_title" content="After You: How Do Driving Agents Negotiate in a City Without Traffic Rules?">
+<meta name="citation_author" content="Ghosh, Swarnendu">
+<meta name="citation_author" content="Sadhukhan, Deepan">
+<meta name="citation_author" content="Chakraborty, Shinjini">
+<meta name="citation_author" content="Mukherjee, Ratul">
+<meta name="citation_author" content="Chandra, Subhadip">
+<meta name="citation_author" content="Šter, Branko">
+<meta name="citation_publication_date" content="2027">
+<meta name="citation_conference_title" content="International Conference on Agents and Artificial Intelligence (ICAART)">
+<meta property="og:title" content="After You: learning cars at junctions without priority rules">
+<meta property="og:description" content="What do learning cars agree on when no light, sign or rule says who goes first?">
+<meta property="og:image" content="https://swa-g.github.io/AfterYou/assets/fig_paint_grid.png">
+<meta property="og:url" content="https://swa-g.github.io/AfterYou/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"After You: How Do Driving Agents Negotiate in a City Without Traffic Rules?","author":[{"@type":"Person","name":"Swarnendu Ghosh"},{"@type":"Person","name":"Deepan Sadhukhan"},{"@type":"Person","name":"Shinjini Chakraborty"},{"@type":"Person","name":"Ratul Mukherjee"},{"@type":"Person","name":"Subhadip Chandra"},{"@type":"Person","name":"Branko Šter"}],"datePublished":"2027","url":"https://swa-g.github.io/AfterYou/","keywords":"multi-agent reinforcement learning, autonomous driving, unsignalised intersection, MetaDrive, safe reinforcement learning"}
+</script>
+<style>
+:root{--ink:#17181a;--soft:#54585e;--line:#d9dbd6;--bg:#fff;--sign:#ffcf1a;--road:#26282c;--code:#f4f4ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+header{background:var(--sign);padding:56px 0 44px}
+h1{font-size:clamp(44px,9vw,104px);line-height:.95;letter-spacing:-.04em;margin:0 0 18px;font-weight:800}
+.sub{font-size:clamp(20px,2.6vw,28px);line-height:1.3;max-width:22em;margin:0 0 26px;font-weight:500}
+.by{margin:0;max-width:46em}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+nav a{background:var(--road);color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:600}
+nav a:hover{background:#000}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #1667c9;outline-offset:3px}
+section{padding:56px 0 0}
+h2{font-size:clamp(26px,3.6vw,38px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;max-width:20em}
+p{max-width:42em;margin:0 0 16px}
+.vids{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:24px}
+figure{margin:0}
+video{aspect-ratio:1;object-fit:contain;background:#eceee8}video,img{width:100%;height:auto;display:block;border-radius:6px}
+figcaption{color:var(--soft);font-size:15px;line-height:1.45;margin-top:8px;max-width:60em}
+figcaption b{color:var(--ink)}
+.fig{margin-top:24px;overflow-x:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;min-width:520px;width:100%;max-width:760px;margin-top:12px}
+th,td{text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{font-size:15px;color:var(--soft);font-weight:600}
+tr.best td{font-weight:700;background:linear-gradient(var(--sign),var(--sign)) left bottom/100% 3px no-repeat}
+pre{background:var(--code);padding:16px 18px;border-radius:6px;overflow-x:auto;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;max-width:860px}
+dl{max-width:42em;margin:0}dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 48px;color:var(--soft);font-size:15px}
+@media(max-width:640px){.vids{grid-template-columns:1fr}header{padding:40px 0 32px}section{padding-top:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>After You</h1>
+<p class="sub">How do driving agents negotiate in a city without traffic rules?</p>
+<p class="by">Swarnendu Ghosh, Deepan Sadhukhan, Shinjini Chakraborty, Ratul Mukherjee, Subhadip Chandra and Branko Šter. ICAART 2027.</p>
+<nav><a href="https://github.com/swa-g/AfterYou">Code</a><a href="https://github.com/swa-g/AfterYou/releases/tag/v1.0.0">Trained models</a><a href="#try">Try it</a><a href="#cite">Cite</a></nav>
+</div></header>
+<main class="w">
+<section>
+<h2>Every car is learning, and nothing says who goes first</h2>
+<p>No lights, no signs, no right of way. We trained fleets of cars at seven kinds of road with ten reinforcement-learning methods and watched what they came to agree on. These are trained fleets in the simulator, seen from above.</p>
+<div class="vids">
+<figure><video src="assets/roundabout.mp4" poster="assets/roundabout.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Cars driving through a roundabout, seen from above"></video><figcaption><b>Roundabout, one shared network (MAPPO-L).</b> Cars find gaps and keep moving.</figcaption></figure>
+<figure><video src="assets/crossing.mp4" poster="assets/crossing.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Cars driving through a 4-way crossing, seen from above"></video><figcaption><b>4-way crossing, one shared network (MAPPO-L).</b></figcaption></figure>
+<figure><video src="assets/onramp.mp4" poster="assets/onramp.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Cars merging from an on-ramp, seen from above"></video><figcaption><b>On-ramp, one shared network (MAPPO-L).</b> Ramp cars merge into highway traffic.</figcaption></figure>
+<figure><video src="assets/frozen.mp4" poster="assets/frozen.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Cars standing still at a crossing, seen from above"></video><figcaption><b>4-way crossing, separate networks with a safety budget (PPO-Lag 1/10).</b> Most cars meet the budget by not moving.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Sharing one network works. A safety budget alone can freeze the road.</h2>
+<p>Cars that share one network arrive far more often and crash less. Cars with separate networks and a safety budget often learn the cheapest way to be safe: standing still. Their training froze in 78 of 105 runs.</p>
+<div class="scroll"><table>
+<thead><tr><th>Method</th><th>Trips that arrive</th><th>Crashes per km (ratio)</th><th>Trips stuck</th></tr></thead>
+<tbody>
+<tr class="best"><td>MAPPO-L, shared</td><td>91%</td><td>0.29</td><td>0%</td></tr>
+<tr><td>MAPPO, shared</td><td>87%</td><td>0.40</td><td>0%</td></tr>
+<tr><td>Shared PPO</td><td>87%</td><td>0.40</td><td>0%</td></tr>
+<tr><td>Direct PPO, separate</td><td>71%</td><td>1.00</td><td>0%</td></tr>
+<tr><td>School graduate (starting policy)</td><td>57%</td><td>1.35</td><td>0%</td></tr>
+<tr><td>CoPO-style, shared</td><td>47%</td><td>0.55</td><td>34%</td></tr>
+<tr><td>PPO-Lag 1/2, separate</td><td>35%</td><td>1.19</td><td>30%</td></tr>
+<tr><td>PPO-Lag 1/10, separate</td><td>18%</td><td>1.47</td><td>60%</td></tr>
+</tbody></table></div>
+<p style="margin-top:12px;color:var(--soft);font-size:15px">Mean of seven scenes, five fleets each. Crashes per km are relative to Direct PPO; lower is better. The paper has all ten methods.</p>
+</section>
+<section>
+<h2>Fewer collisions, but hardly any new rules</h2>
+<p>After training, more conflicts end cleanly: for six of eight methods we could classify, the share rises from 32% to between 40% and 53%. Who goes first changes much less. First come, first served was already in the starting policy, and giving way to the right never appears at the crossing.</p>
+<figure class="fig"><img src="assets/fig_paint_grid.png" loading="lazy" alt="Car trajectories at six junction types for the starting policy and three trained methods, coloured by speed"><figcaption>Every trajectory in the first 100 seconds of each test. Colour shows speed, white means standing, crosses mark collisions. Rows: the starting policy and three trained methods.</figcaption></figure>
+<figure class="fig"><img src="assets/fig_scenes.png" loading="lazy" alt="Maps of the seven scenes showing where conflicts between cars happen"><figcaption>The seven scenes and where cars come into conflict, with close-ups of the busiest spots.</figcaption></figure>
+</section>
+<section id="try">
+<h2>Try it on your laptop</h2>
+<p>Python 3.9 to 3.12, no GPU. The demo downloads a trained fleet and saves a video like the ones above.</p>
+<pre>pip install git+https://github.com/swa-g/AfterYou
+afteryou demo --scene roundabout --method mappo-l
+afteryou test --scene crossing --method shared-ppo
+afteryou train --scene crossing --method shared-ppo</pre>
+</section>
+<section>
+<h2>Questions</h2>
+<dl>
+<dt>What is in the release?</dt><dd>Seven MetaDrive scenes, the training code for ten methods, the paper's test, and 355 trained models: five fleets for each method and scene, and five starting policies.</dd>
+<dt>Which methods are included?</dt><dd>Direct PPO, two fixed penalties, PPO-Lagrangian with three budgets, Shared PPO, MAPPO, MAPPO-L and a CoPO-style baseline.</dd>
+<dt>Can I test my own method?</dt><dd>Yes. The scenes are a regular MetaDrive multi-agent environment, and <code>afteryou test --run</code> measures any fleet trained with this code.</dd>
+<dt>Is this safe for real cars?</dt><dd>No. It is a simulation study, and crash rates are far above human ones.</dd>
+</dl>
+</section>
+<section id="cite">
+<h2>Cite</h2>
+<pre>@inproceedings{ghosh2027afteryou,
+  title     = {After You: How Do Driving Agents Negotiate in a City Without Traffic Rules?},
+  author    = {Ghosh, Swarnendu and Sadhukhan, Deepan and Chakraborty, Shinjini and Mukherjee, Ratul and Chandra, Subhadip and {\v{S}}ter, Branko},
+  booktitle = {Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART)},
+  year      = {2027}
+}</pre>
+</section>
+</main>
+<footer><div class="w">Code and models under the MIT licence. Built on <a href="https://github.com/metadriverse/metadrive">MetaDrive</a>.</div></footer>
+</body>
+</html>

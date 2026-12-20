@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the trained models, please cite the paper."
+title: "After You: learning cars at junctions without priority rules"
+type: software
+license: MIT
+repository-code: "https://github.com/swa-g/AfterYou"
+url: "https://swa-g.github.io/AfterYou/"
+authors: &authors
+  - {family-names: Ghosh, given-names: Swarnendu}
+  - {family-names: Sadhukhan, given-names: Deepan}
+  - {family-names: Chakraborty, given-names: Shinjini}
+  - {family-names: Mukherjee, given-names: Ratul}
+  - {family-names: Chandra, given-names: Subhadip}
+  - {family-names: Šter, given-names: Branko}
+preferred-citation:
+  type: conference-paper
+  title: "After You: How Do Driving Agents Negotiate in a City Without Traffic Rules?"
+  authors: *authors
+  year: 2027
+  collection-title: "Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART 2027)"
