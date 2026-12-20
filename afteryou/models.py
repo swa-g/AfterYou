@@ -4,6 +4,7 @@ import json
 import os
 import shutil
 import tempfile
+import time
 import urllib.request
 import zipfile
 
@@ -51,8 +52,15 @@ def _download(asset):
         path = os.path.join(tmp, "a.zip")
         base = os.environ.get("AFTERYOU_RELEASE", RELEASE)  # a file:// folder also works
         print(f"downloading {asset}.zip ({sums[asset]['bytes'] / 1e6:.0f} MB)", flush=True)
-        with urllib.request.urlopen(f"{base}/{asset}.zip") as r, open(path, "wb") as f:
-            shutil.copyfileobj(r, f)
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(f"{base}/{asset}.zip") as r, open(path, "wb") as f:
+                    shutil.copyfileobj(r, f)
+                break
+            except OSError as e:  # includes HTTP errors: GitHub sometimes answers 404 or 5xx for a moment
+                if attempt == 3:
+                    raise RuntimeError(f"could not download {base}/{asset}.zip ({e}); check your connection") from e
+                time.sleep(3 * (attempt + 1))
         h = hashlib.sha256(open(path, "rb").read()).hexdigest()
         if h != sums[asset]["sha256"]:
             raise RuntimeError(f"{asset}.zip is damaged (checksum differs); please try again")
